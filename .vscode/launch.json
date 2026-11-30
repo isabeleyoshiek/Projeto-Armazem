@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Rodar Projeto Armazem",
+            "request": "launch",
+            "mainClass": "gui.Launcher",
+            "projectName": "projeto-armazem"
+        }
+    ]
+}
